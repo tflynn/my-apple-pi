@@ -37,3 +37,25 @@ function pi_env() {
 }
 
 ```
+## Bootstrapping pi
+
+Like any other good agent, pi needs access to an llm.
+
+Create or update `'~/.pi/agents/models.json'` with a provider configuration
+similar to this one.
+
+```
+{
+  "providers": {
+    "LMStudio": {
+      "baseUrl": "http://127.0.0.1:1234/v1",
+      "api": "openai-completions",
+      "apiKey": "lmstdio",
+      "models": [
+        { "id": "qwen3.5-35b-a3b" }
+      ]
+    }
+  }
+}  
+```
+

@@ -58,4 +58,9 @@ similar to this one.
   }
 }  
 ```
+### Install MCP Support
+
+```
+pi install npm:pi-mcp-extension
+```
 
